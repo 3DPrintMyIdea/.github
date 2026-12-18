@@ -13,7 +13,10 @@
 - Website, quotes and shop: [3dprintmyidea.fr](https://3dprintmyidea.fr)
 - Free models: [MakerWorld](https://makerworld.com/fr/@3DPrintMyIDea)
 - Instagram: [@3dprintmyidea](https://www.instagram.com/3dprintmyidea/)
+- Support the workshop: [Ko-fi](https://ko-fi.com/3dprintmyidea)
+
+[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/3dprintmyidea)
 
 ---
 
-**En français** : atelier d'impression 3D dans les Vosges. Impression FDM et résine, modélisation 3D sur mesure, gravure laser, et de l'électronique pour donner vie aux créations imprimées. GlowEyes donne des yeux animés aux créatures imprimées en 3D, avec un [guide de montage en français](https://github.com/3DPrintMyIdea/GlowEyes/blob/main/docs/GUIDE_FR.md). Devis et boutique sur [3dprintmyidea.fr](https://3dprintmyidea.fr).
+**En français** : atelier d'impression 3D dans les Vosges. Impression FDM et résine, modélisation 3D sur mesure, gravure laser, et de l'électronique pour donner vie aux créations imprimées. GlowEyes donne des yeux animés aux créatures imprimées en 3D, avec un [guide de montage en français](https://github.com/3DPrintMyIdea/GlowEyes/blob/main/docs/GUIDE_FR.md). Devis et boutique sur [3dprintmyidea.fr](https://3dprintmyidea.fr). Pour soutenir l'atelier : [Ko-fi](https://ko-fi.com/3dprintmyidea).
